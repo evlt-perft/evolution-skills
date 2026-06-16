@@ -4,7 +4,7 @@ Personal Codex skills for repeatable content and workflow production.
 
 ## Skills
 
-- `crafting-xhs-industry-posts`: turn industry-chain investment or business topics into sourced, publish-safe Xiaohongshu packages with cover images, carousel cards, vertical video, captions, hashtags, and watchlists.
+- `crafting-xhs-industry-posts`: turn industry-chain investment or business topics into sourced, publish-safe Xiaohongshu packages with cover images, carousel cards, vertical video, editable voiceover narration, captions, hashtags, and watchlists.
 
 ## Install
 

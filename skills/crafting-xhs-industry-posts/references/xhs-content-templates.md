@@ -68,6 +68,72 @@ For sensitive finance topics, create two cover title options:
 - For potentially sensitive finance posts, keep the caption shorter and reduce stock-name density.
 - End with tracking signals: orders, ASP, margin, certification, capacity utilization, capex, inventory.
 
+## Video Voiceover and Subtitle Templates
+
+Use this section when the user asks for视频, 旁白, 剪辑文案, 配音稿, 口播稿, subtitles, or a full Xiaohongshu content package.
+
+Deliver voiceover as editable text in the copy pack. Prefer three layers:
+
+1. **30-60s compact narration**: suitable for a short vertical video made from carousel cards.
+2. **60-90s detailed narration**: optional when the topic is complex or the user asks for deeper analysis.
+3. **Card-by-card table**: include card number, duration, voiceover, and subtitle line.
+
+### Voiceover Style
+
+- Write spoken Chinese, not article paragraphs.
+- Do not read the screen word-for-word. Use narration to connect the cards and explain why the card matters.
+- Use first-person calibrated language: `我更关注`, `我的理解是`, `这里要分清楚`, `后面重点看`.
+- Keep finance wording publish-safe: `研究线索`, `观察池`, `验证指标`, `不构成买卖建议`.
+- Avoid salesy commands: `马上买`, `必须看`, `闭眼入`, `确定涨`, `翻倍`.
+- Keep subtitles short enough for editing, usually 8-18 Chinese characters per subtitle beat.
+- Put uncertainty in the voiceover when evidence is limited: `目前更稳妥的说法是`, `如果后续落地`, `还需要看订单和业绩验证`.
+
+### 45s Voiceover Skeleton
+
+```text
+0-4s：
+今天这条消息，表面看是<事件>，但我更关注它背后的<产业链/卡点>。
+
+4-10s：
+先说边界。现在能确认的是<已验证事实>，还不能直接等同于<容易过度解读的结论>。
+
+10-22s：
+拆产业链要看三层：上游是<材料/设备>，中游是<制造/封测/模组>，下游是<需求场景>。
+
+22-34s：
+真正有变化的地方，不是概念热度，而是<订单/ASP/认证/产能/规格>开始被验证。
+
+34-42s：
+A股这边我不会直接说买谁，更适合放进观察池，看<2-3个验证指标>。
+
+42-45s：
+最后提醒，产业链研究不等于投资建议，后面还是看业绩兑现。
+```
+
+### Card-by-Card Voiceover Table
+
+```markdown
+| Card | Duration | Voiceover | Subtitle |
+| --- | --- | --- | --- |
+| 1 | 3s | <one-sentence hook, do not repeat cover exactly> | <short subtitle> |
+| 2 | 4s | <source/evidence boundary> | <source signal> |
+| 3 | 4s | <what happened in plain language> | <what changed> |
+| 4 | 5s | <industry chain map explanation> | <three chain layers> |
+| 5 | 5s | <real bottleneck> | <real bottleneck> |
+| 6 | 5s | <why now> | <why now> |
+| 7 | 5s | <beneficiary mechanism, not stock pitch> | <mechanism> |
+| 8 | 4s | <observation pool and tracking criteria> | <research clues> |
+| 9 | 4s | <conclusion, risks, non-advice> | <track validation> |
+```
+
+### Editing Notes
+
+- If card text is dense, make narration slower and hold the card longer.
+- If a card has a source screenshot, let it breathe for at least 4 seconds.
+- If the video is generated from 9 cards, default to 3-5 seconds per card; adjust based on narration length.
+- Put the strongest spoken hook in the first 3 seconds.
+- End with a risk and tracking line, not a trading call.
+
 ## Watchlist Language
 
 Use masked names when requested:

@@ -38,9 +38,11 @@ Use this section when the user asks for封面, 单独封面图, 爆款封面, �
 ## Video Workflow
 
 - Use the final image cards as frames.
-- Hold each card long enough to read, usually 2.5-4 seconds.
+- Hold each card long enough to read and match the narration, usually 2.5-5 seconds.
 - Export H.264 MP4 with `yuv420p` for compatibility.
 - If converting 4:5 cards to 9:16, center the card and use a blurred/lightened background fill rather than cropping text.
+- Include editable voiceover text in the copy pack when video is requested: compact narration, optional detailed narration, card-by-card timing, and short subtitle lines.
+- If narration length and card count conflict, adjust `--seconds-per-card` or create pacing notes instead of forcing rushed narration.
 - When the user asks for video, create the MP4 before final response. Prefer the bundled script:
 
 ```bash
@@ -61,6 +63,8 @@ Run checks before claiming completion:
 - All card dimensions are correct.
 - Standalone cover image exists, is `1080x1350`, and remains readable as a thumbnail.
 - Video dimensions, duration, codec, and pixel format are correct.
+- Copy pack includes voiceover narration, subtitle lines, and timing notes when video is requested.
+- Subtitle lines are short enough to fit on mobile and do not duplicate every on-screen bullet.
 - Validate video with `ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,pix_fmt,r_frame_rate,duration -of default=nw=1 <video.mp4>`.
 - Text does not overflow or collide with images.
 - Watermark is visible but does not compete with content.
