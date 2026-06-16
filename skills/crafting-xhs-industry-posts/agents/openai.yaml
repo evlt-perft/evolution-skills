@@ -1,0 +1,7 @@
+interface:
+  display_name: "小红书产业链爆款"
+  short_description: "把产业链研究做成有封面、有来源、低敏感的小红书图文视频包"
+  default_prompt: "Use $crafting-xhs-industry-posts to turn this industry-chain topic into a publish-safe Xiaohongshu package with a standalone cover image, source evidence, carousel/video assets, caption, tags, risk wording, and a sourced watchlist."
+
+policy:
+  allow_implicit_invocation: true
